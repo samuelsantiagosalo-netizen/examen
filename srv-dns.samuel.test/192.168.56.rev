@@ -1,0 +1,7 @@
+; files/srv-dns.samuel.test/192.168.56.rev
+$TTL 86400
+@ IN SOA srv-dns.samuel.test. admin.olimpo.test. (
+1 3600 1800 604800 86400 )
+@ IN NS srv-dns.olimpo.test.
+10 IN PTR srv-dns.test.
+11 IN PTR srv-web.samuel.test.
